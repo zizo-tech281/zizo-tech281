@@ -1,16 +1,33 @@
-## Hi there 👋
+<div dir="rtl">
 
-<!--
-**zizo-tech281/zizo-tech281** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# أهلاً 👋
 
-Here are some ideas to get you started:
+طالب في المرحلة الثانوية في مصر، بتعلّم البرمجة والذكاء الاصطناعي. بدأت بـ Python و JavaScript، وبحب أفهم الحاجة من جواها: إزاي بتشتغل فعلًا، مش بس إزاي تتكتب.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## What I'm building
+
+**[ZIAD_SITE](https://github.com/zizo-tech281/ZIAD_SITE)** — a small Arabic interactive site that explains HTTPS and TLS: what encryption, authentication and secure connections actually do, with a demo you can try in the browser.
+
+**Live:** https://zizo-tech281.github.io/ZIAD_SITE/
+
+## What I'm learning
+
+- Python fundamentals
+- JavaScript and the browser
+- How the web works under the hood: HTTP, TLS, certificates
+
+## Tools I use
+
+`HTML` · `CSS` · `JavaScript` · `Python` · `Git` · `GitHub`
+
+---
+
+<div dir="rtl">
+
+## تواصل
+
+لو عندك سؤال عن أي مشروع، افتح Issue في الريبو أو ابعتلي رسالة من هنا على GitHub.
+
+</div>
